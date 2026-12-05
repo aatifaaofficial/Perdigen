@@ -1,0 +1,34 @@
+flowchart LR
+    User((User))
+
+    subgraph System["Personal Diet Journal System"]
+        UC1([Register])
+        UC2([Login])
+        UC3([View Dashboard])
+        UC4([Manage Meals])
+        UC5([Track Calories])
+        UC6([Track Water Intake])
+        UC7([Track Mood])
+        UC8([Track Energy])
+        UC9([Track Sleep])
+        UC10([Track Weight])
+        UC11([Track Exercise])
+        UC12([View Reports])
+        UC13([View Smart Insights])
+        UC14([Manage Profile])
+    end
+
+    User --> UC1
+    User --> UC2
+    User --> UC3
+    User --> UC4
+    User --> UC5
+    User --> UC6
+    User --> UC7
+    User --> UC8
+    User --> UC9
+    User --> UC10
+    User --> UC11
+    User --> UC12
+    User --> UC13
+    User --> UC14

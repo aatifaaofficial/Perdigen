@@ -1,0 +1,60 @@
+erDiagram
+    USERS {
+        string id PK "PROPOSED: Supabase Auth identifier"
+        string name "PROPOSED"
+        string email "PROPOSED: authentication account"
+        datetime created_at "PROPOSED"
+    }
+
+    FOOD {
+        string id PK "EXISTING MODEL"
+        string name "EXISTING MODEL"
+        string category "EXISTING MODEL"
+        string serving_size "EXISTING MODEL"
+        decimal calories "EXISTING MODEL"
+        decimal protein "EXISTING MODEL"
+        decimal carbohydrates "EXISTING MODEL"
+        decimal fat "EXISTING MODEL"
+        decimal fiber "EXISTING MODEL"
+        string image "EXISTING MODEL"
+    }
+
+    MEALS {
+        string id PK "EXISTING MODEL"
+        string user_id FK "PROPOSED"
+        string meal_type "EXISTING MODEL"
+        date meal_date "EXISTING MODEL"
+    }
+
+    MEAL_ITEMS {
+        string id PK "PROPOSED junction record"
+        string meal_id FK "PROPOSED"
+        string food_id FK "PROPOSED"
+        decimal quantity "EXISTING MODEL"
+    }
+
+    DAILY_HEALTH {
+        string id PK "PROPOSED"
+        string user_id FK "PROPOSED"
+        date record_date "PROPOSED"
+        decimal water_intake "PROPOSED"
+        string mood "PROPOSED"
+        decimal energy_level "PROPOSED"
+        decimal sleep_hours "PROPOSED"
+        integer exercise_minutes "PROPOSED"
+        decimal calories_consumed "PROPOSED"
+        decimal health_score "PROPOSED"
+    }
+
+    WEIGHT_HISTORY {
+        string id PK "PROPOSED"
+        string user_id FK "PROPOSED"
+        decimal weight "PROPOSED"
+        datetime recorded_at "PROPOSED"
+    }
+
+    USERS ||--o{ MEALS : "owns"
+    MEALS ||--|{ MEAL_ITEMS : "contains"
+    FOOD ||--o{ MEAL_ITEMS : "is referenced by"
+    USERS ||--o{ DAILY_HEALTH : "records"
+    USERS ||--o{ WEIGHT_HISTORY : "records"

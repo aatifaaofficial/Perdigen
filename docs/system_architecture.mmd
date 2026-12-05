@@ -1,0 +1,22 @@
+flowchart TB
+    User((User))
+
+    subgraph Confirmed["Confirmed in Existing Code"]
+        Flutter["Flutter Mobile App<br/>Dart UI and navigation"]
+        MockData["Mock data and dashboard models"]
+        MockRepo["MockMealRepository<br/>in-memory meal operations"]
+    end
+
+    subgraph Planned["Planned Architecture - Not Yet Confirmed"]
+        Supabase["Supabase Backend<br/>Auth, API, and Row Level Security"]
+        PostgreSQL[("PostgreSQL Database")]
+    end
+
+    User -->|"Uses"| Flutter
+    Flutter --> MockData
+    Flutter --> MockRepo
+    Flutter -. "Planned API connection" .-> Supabase
+    Supabase -. "Planned database access" .-> PostgreSQL
+
+    style Confirmed fill:#E8F5E9,stroke:#2E7D32
+    style Planned fill:#FFF3E0,stroke:#EF6C00
