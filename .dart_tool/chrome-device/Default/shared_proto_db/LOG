@@ -1,7 +1,10 @@
-2026/11/16-23:37:47.789 3a9c Reusing MANIFEST C:\Users\LAPTOP~1\AppData\Local\Temp\flutter_tools.f26c877b\flutter_tools_chrome_device.d46034a8\Default\shared_proto_db/MANIFEST-000001
-2026/11/16-23:37:47.790 3a9c Recovering log #13
-2026/11/16-23:37:47.791 3a9c Reusing old log C:\Users\LAPTOP~1\AppData\Local\Temp\flutter_tools.f26c877b\flutter_tools_chrome_device.d46034a8\Default\shared_proto_db/000013.log 
-2026/11/16-23:37:47.792 3a9c Delete type=0 #3
-2026/11/16-23:37:47.792 3a9c Delete type=0 #4
-2026/11/16-23:37:47.792 3a9c Delete type=0 #7
-2026/11/16-23:37:47.792 3a9c Delete type=0 #10
+2026/12/05-18:28:17.996 5128 Reusing MANIFEST C:\Users\LAPTOP~1\AppData\Local\Temp\flutter_tools.e573a8f4\flutter_tools_chrome_device.e51ab2b6\Default\shared_proto_db/MANIFEST-000001
+2026/12/05-18:28:17.997 5128 Recovering log #13
+2026/12/05-18:28:17.999 5128 Reusing old log C:\Users\LAPTOP~1\AppData\Local\Temp\flutter_tools.e573a8f4\flutter_tools_chrome_device.e51ab2b6\Default\shared_proto_db/000013.log 
+2026/12/05-18:28:18.002 5128 Delete type=0 #3
+2026/12/05-18:28:18.002 5128 Delete type=0 #4
+2026/12/05-18:28:18.002 5128 Delete type=0 #7
+2026/12/05-18:28:18.002 5128 Delete type=0 #10
+2026/12/05-18:30:06.109 5128 Level-0 table #17: started
+2026/12/05-18:30:06.126 5128 Level-0 table #17: 140286 bytes OK
+2026/12/05-18:30:06.128 5128 Delete type=0 #13
